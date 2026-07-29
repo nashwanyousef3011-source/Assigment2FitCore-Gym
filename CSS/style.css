@@ -1,0 +1,454 @@
+/* ======================================================== */
+/* ========== GLOBAL RESET & BASE STYLES ========== */
+/* ======================================================== */
+
+/* ---- Container: centers content with padding ---- */
+.container {
+    padding: 3% 10%;
+    margin: auto;
+    font-family: Arial, sans-serif;
+    text-transform: capitalize;
+    line-height: 2rem;
+}
+
+/* ---- Paragraphs: default gray color ---- */
+p {
+    color: gray;
+}
+
+/* ---- Universal reset: remove default margins/paddings & use border-box ---- */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* ======================================================== */
+/* ========== HERO / HEADER SECTION ========== */
+/* ======================================================== */
+
+/* ---- Hero section columns: left (text) & right (image) ---- */
+.Hero_Section {
+    float: left;
+    width: 50%;
+    height: 100%;
+    padding: 5%;
+}
+
+/* ---- Main heading style ---- */
+h1 {
+    padding-right: 40px;
+    font-size: 50px;
+    line-height: 4rem;
+}
+
+/* ---- Hero paragraph spacing ---- */
+.Hero_Section p {
+    padding: 20px 0;
+    color: gray;
+    font-size: 20px;
+}
+
+/* ---- Call-to-action buttons (both) ---- */
+.a1, .a2 {
+    text-decoration: none;
+    padding: 20px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 60px 20px;
+}
+
+/* ---- Primary button (black background) ---- */
+.a1 {
+    background-color: black;
+    color: white;
+    margin-left: 0;
+}
+
+/* ---- Secondary button (outline style) ---- */
+.a2 {
+    background-color: white;
+    color: gray;
+    border: 2px solid gray;
+}
+
+/* ---- Clearfix: clears floated elements ---- */
+.clear_both {
+    clear: both;
+}
+
+/* ---- Hero image styling ---- */
+.Hero_Section img {
+    width: 70%;
+    border-radius: 10px;
+}
+
+/* ======================================================== */
+/* ========== WHY CHOOSE US SECTION ========== */
+/* ======================================================== */
+
+/* ---- Section container padding ---- */
+.Why_Choose_Us {
+    padding: 5%;
+}
+
+/* ---- Cards container background ---- */
+.Why_Choose_Us .cards {
+    background-color: white;
+}
+
+/* ---- Section title styling ---- */
+.Why_Choose_Us .tittle {
+    margin-top: 90px;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 20px;
+}
+
+/* ---- Each feature card: floated left, 30% width ---- */
+.Why_Choose_Us .cards .card {
+    float: left;
+    width: 30%;
+    box-sizing: border-box;
+    margin-right: 1%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* ---- Individual card background colors ---- */
+.Why_Choose_Us .cards .card .inner-card {
+    background-color: rgba(208, 226, 255, 1); /* Blue tint */
+}
+.Why_Choose_Us .cards .card .inner-card2 {
+    background-color: #bfffD6; /* Green tint */
+}
+.Why_Choose_Us .cards .card .inner-card3 {
+    background-color: #ebe0ff; /* Purple tint */
+}
+
+/* ---- Icon container styling ---- */
+.Why_Choose_Us .cards .card .icon {
+    display: inline-block;
+    padding: 5px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* ---- Icon background colors based on card type ---- */
+.Why_Choose_Us .cards .card .icon.First {
+    background-color: blue;
+}
+.Why_Choose_Us .cards .card .icon.sec {
+    background-color: darkgreen;
+}
+.Why_Choose_Us .cards .card .icon.third {
+    background-color: purple;
+}
+
+/* ---- Inner icon (white square inside) ---- */
+.Why_Choose_Us .cards .card .icon .innerIcon {
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: white;
+    margin: auto;
+    margin-top: 10px;
+}
+
+/* ---- Special: second icon gets circular shape ---- */
+.Why_Choose_Us .cards .card .icon .innerIcon.sec {
+    border-radius: 50%;
+}
+
+/* ======================================================== */
+/* ===== "MORE THAN JUST A GYM" SUB-SECTION ===== */
+/* ======================================================== */
+
+/* ---- Image border radius ---- */
+.more-than-justa-gym img {
+    border-radius: 10px;
+}
+
+/* ---- Two columns: image (left) & content (right) ---- */
+.more-than-justa-gym .td {
+    float: left;
+    width: 50%;
+    margin-top: 40px;
+}
+
+/* ---- Image takes almost full width of its column ---- */
+.td img {
+    width: 98%;
+}
+
+/* ---- Each feature item: left border & padding ---- */
+.more-than-justa-gym .td div {
+    border-left: 5px solid black;
+    padding: 20px;
+    margin: 2%;
+    height: 83px;
+}
+
+/* ======================================================== */
+/* ========== MEMBER REVIEWS SECTION ========== */
+/* ======================================================== */
+
+/* ---- Section padding ---- */
+.What-Our-Members-Say {
+    padding: 5%;
+}
+
+/* ---- Section title styling ---- */
+.What-Our-Members-Say .title {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 20px;
+    margin-top: 90px;
+}
+
+/* ---- Each review card: floated left, 30% width ---- */
+.What-Our-Members-Say .items .item {
+    padding: 10px;
+    float: left;
+    width: 30%;
+    margin-right: 1%;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 40px;
+    background-color: oklch(88.2% .059 254.128);
+}
+
+/* ---- Avatar + name wrapper: two columns inside card ---- */
+.img-wordls {
+    float: left;
+    width: 49%;
+}
+
+/* ---- Avatar image: circular ---- */
+.What-Our-Members-Say .item .avatar img {
+    width: 50%;
+    border-radius: 50%;
+}
+
+/* ---- Third card special background (pink tint) ---- */
+.What-Our-Members-Say .item.item3 {
+    background-color: rgba(243, 179, 214, 0.4);
+}
+
+/* ---- Stats footer at bottom of reviews ---- */
+.What-Our-Members-Say footer {
+    background-color: oklch(88.2% .059 254.128);
+    margin-top: 50px;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+/* ---- Each stat number: floated left, 23% width ---- */
+.What-Our-Members-Say footer .fh {
+    float: left;
+    width: 23%;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 6px;
+    margin-right: 1%;
+}
+
+/* ======================================================== */
+/* ========== MEMBERSHIP FORM SECTION ========== */
+/* ======================================================== */
+
+/* ---- Form section padding ---- */
+.Ready-to-Start-Your-Fitness-Journey {
+    padding: 10%;
+}
+
+/* ---- Form title: centered with max width ---- */
+.Ready-to-Start-Your-Fitness-Journey .title {
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 20px;
+    margin-top: 90px;
+    width: 80%;
+    margin: auto;
+}
+
+/* ---- Labels for first/last name: floated left ---- */
+.Ready-to-Start-Your-Fitness-Journey .label {
+    width: 40%;
+    float: left;
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+/* ---- All labels: block display with top margin ---- */
+label {
+    color: rgba(95, 84, 153, 0.999);
+    display: block;
+    margin-top: 30px;
+}
+
+/* ---- Input wrappers for first/last name: floated left ---- */
+.Ready-to-Start-Your-Fitness-Journey .input-name {
+    width: 40%;
+    float: left;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 3px solid gray;
+    margin-right: 20px;
+}
+
+/* ---- Input inside wrapper: full width, no border ---- */
+.Ready-to-Start-Your-Fitness-Journey .input-name input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+/* ---- Email input: full width, no border (overridden below) ---- */
+input[type="email"] {
+    width: 100%;
+    font-size: 20px;
+    border: 3px solid gray;
+    display: block;
+    max-width: 100%;
+    border: none;
+}
+
+/* ---- Phone input: full width, no border ---- */
+input[type="tel"] {
+    min-width: 100%;
+    border: none;
+}
+
+/* ---- All form inputs, selects: shared styling ---- */
+div input[type="tel"],
+div input[type="email"],
+div select {
+    width: 100%;
+    border: 1px solid rgb(192, 189, 189);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* ---- Textarea: full width with fixed height ---- */
+textarea {
+    width: 100%;
+    height: 100px;
+    font-size: 20px;
+    border: 3px solid gray;
+    display: block;
+    max-width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* ---- Submit button: full width, black background ---- */
+button {
+    width: 100%;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    margin-top: 30px;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+/* ---- Form footer (terms) ---- */
+form footer {
+    clear: both;
+    margin-top: 20px;
+    text-align: center;
+    color: gray;
+}
+
+/* ---- Remove outline on focus for inputs, textarea, select ---- */
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+}
+input,
+textarea,
+select {
+    outline: none;
+}
+
+/* ======================================================== */
+/* ========== SITE FOOTER (LAST-FOOTER) ========== */
+/* ======================================================== */
+
+/* ---- Footer container: dark background ---- */
+.Last-Footer {
+    padding: 4%;
+    background-color: rgb(16, 23, 33);
+    margin-top: 50px;
+}
+
+/* ---- Footer columns: 3 items, floated left ---- */
+.Last-Footer .items .item {
+    padding: 10px;
+    float: left;
+    width: 30%;
+    margin-right: 1%;
+    margin-top: 40px;
+    color: white;
+}
+
+/* ---- Social/quick links container spacing ---- */
+.Last-Footer .items .item .links {
+    margin-top: 30px;
+}
+
+/* ---- Quick links (part2): list items stacked vertically ---- */
+.Last-Footer .items .item .links.part2 ul li {
+    display: block;
+    margin-top: 10px;
+}
+
+/* ---- Social links: inline display ---- */
+.Last-Footer .items .item ul li {
+    display: inline;
+    margin-right: 10px;
+    margin-top: 40px;
+}
+
+/* ---- Link color: gray, no underline ---- */
+.Last-Footer .items .item ul li a {
+    text-decoration: none;
+    color: gray;
+}
+
+/* ---- Phone link: gray, no underline ---- */
+.link-phone a {
+    text-decoration: none;
+    color: gray;
+}
+
+/* ---- Bottom bar: copyright (left) & legal links (right) ---- */
+.end p {
+    float: left;
+}
+.end ul {
+    float: right;
+}
+
+/* ---- Legal links: inline display with spacing ---- */
+.end ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+/* ---- Legal links: gray, no underline ---- */
+.end ul li a {
+    text-decoration: none;
+    color: gray;
+}
+
+/* ---- Horizontal rule (divider) ---- */
+hr {
+    color: gray;
+}
